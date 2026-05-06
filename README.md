@@ -22,6 +22,3 @@ This project is a simple chatbot built using rule-based logic in Python.
 4. Chatbot replies based on predefined rules
 5. Chat continues until user exits
 
-## How to Run
-```bash
-python rule_based_chatbot.py
